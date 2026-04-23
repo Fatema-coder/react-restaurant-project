@@ -4,7 +4,7 @@ A responsive React project that combines multiple interactive UI features in one
 
 ## 🚀 Live Demo
 
-🔗 https://your-vercel-link.vercel.app
+🔗 [react-restaurant-project-six.vercel.app](https://react-restaurant-project-six.vercel.app)
 
 ## 🚀 Features
 
